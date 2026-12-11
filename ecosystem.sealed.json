@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-payment-processing-engine",
+  "iv": "0MNsk2RnNNijgp86",
+  "authTag": "J8EGlp4JtU0cQb9xHuKzRw",
+  "ciphertext": "QWCkcSxY0k8maReMMKvbe00qDXlq2sAHP5cnqhbiPAvO7KcJUebeY5rybMEcV6jCnBcSXdutiODDl8Wex-kQ548OHaG3e9Ye5N4KhlFGWEjivYJ-KB29sKipvTEXoeEUpiZ6dpFyXY8bHqZPE2pt7U1AfXfgzAjpxBb4NyD-G6z0L0KwIXcMLLiBj3zHX1Tm6GrM_TECmJPfg5TNtOjIdX5nzCKOwu54gb_30JMTYz2nqTAttRRxA2911_2srsuEesQPpzCoHnTcLn9Wpjy-yI5eAb4UV09Iu86l0ahp63_4Wfg56mS8Il_tj57kgrcRv8YUJAYqTwnAT5i_1BOoh6orLSdFKsMwZnpfZ48DypE90hZXDtZp-TEjoqm_5Ic4ZllkHfS6M2sGUYaAZm6pPjDzd9Tks3bweT_Dz0Y5d7hxP1XS6OYDq9DTxwIX1sGARyKEcClp1sTM8u2ErjCP-Q4LO4uVSH0Q7VGCZAxiqmv9b2TrPfUg742NmsQJ65sAczKgCVTlbyAzZqkMTZraPbuZ6_FMjyaCerooLCDhOCb-jVLgFpUUIoE0qfsn5UjWW0JBfRVPWMz47LT-UcEU77JwXixuQJpUSks5p_5Su0lUpoY-Fc4rm2DZJgHkhIZVBBmphc_OHZkjmn0Q2nb0ySuS8FMNUXgZ7dn9oSF994wrBr7wX8dY-5QSXlFr1CUKiQYdK5ZxVp9ZNqBTZbIWIQr7SwT07qcM346QVnorkqdTAU-s19yaCEOYQRDW_PvfjeEj_Rb5mhHID0a7rQ",
+  "encryptedAt": "2026-12-11T10:23:46.915Z"
+}
