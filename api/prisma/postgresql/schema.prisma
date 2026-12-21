@@ -41,3 +41,16 @@ model ProtectedUserSession {
   @@index([expiresAt])
   @@map("protected_user_sessions")
 }
+
+model EcosysPaymentProcessingEngineProjectRecord {
+  id                 String   @id @default(cuid())
+  ecosystemProjectId String
+  recordKey           String
+  recordType          String
+  payload             Json
+  recordedAt          DateTime
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, recordType, recordedAt])
+  @@map("eco_payment_processing_engine_projectrecords")
+}
