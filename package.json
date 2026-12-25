@@ -1,5 +1,5 @@
 {
-  "name": "eco-payment-processing-engine",
+  "name": "@eco/payment-processing-engine",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
